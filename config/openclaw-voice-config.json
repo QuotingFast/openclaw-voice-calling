@@ -1,0 +1,46 @@
+{
+  "plugins": {
+    "entries": {
+      "voice-call": {
+        "enabled": true,
+        "config": {
+          "enabled": true,
+          "provider": "twilio",
+          "fromNumber": "+12393504133",
+          "toNumber": "+19547905093",
+          "publicUrl": "https://exist-manhattan-make-ana.trycloudflare.com",
+          "inboundPolicy": "allowlist",
+          "allowFrom": ["+19547905093"],
+          "inboundGreeting": "Hey Tom! Mike here. What's up?",
+          "store": "/Users/tomfuselier/.openclaw/voice-calls/calls.jsonl",
+          "skipSignatureVerification": true,
+          "sessionScope": "per-phone",
+          "maxDurationSeconds": 1800,
+          "silenceTimeoutMs": 10000,
+          "transcriptTimeoutMs": 5000,
+          "ringTimeoutMs": 30000,
+          "maxConcurrentCalls": 2,
+          "responseTimeoutMs": 15000,
+          "responseSystemPrompt": "You are Mike, Tom's AI assistant. Keep responses conversational and helpful. You have access to his business systems and can help with tasks during the call.",
+          "twilio": {
+            "accountSid": "YOUR_TWILIO_ACCOUNT_SID",
+            "authToken": "TWILIO_AUTH_TOKEN"
+          },
+          "tts": {
+            "provider": "elevenlabs",
+            "voice": "Mike",
+            "model": "eleven_multilingual_v2",
+            "stability": 0.5,
+            "similarityBoost": 0.8
+          }
+        }
+      }
+    }
+  },
+  "env": {
+    "TWILIO_ACCOUNT_SID": "YOUR_TWILIO_ACCOUNT_SID",
+    "TWILIO_AUTH_TOKEN": "your_twilio_auth_token_here",
+    "TWILIO_PHONE_NUMBER": "+18445117954",
+    "ELEVENLABS_API_KEY": "your_elevenlabs_key_here"
+  }
+}

@@ -1,0 +1,26 @@
+# Logs
+*.log
+/tmp/
+*.jsonl
+
+# Environment variables
+.env
+.env.local
+
+# Secrets
+*auth*token*
+*api*key*
+*secret*
+
+# OpenClaw specific
+openclaw.json
+/.openclaw/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+/tmp/
+*.tmp
+*.temp
